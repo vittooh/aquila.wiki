@@ -39,6 +39,9 @@ https://pratapsharma.io/api-naming-convention
 A linguagem deve ficar a cargo da pessoa que irá desenvolver, lembrando que é bom pegar
 linguagens que tenham suporte ou driver de conexão com o mongodb.
 
+## Documentação
+Fazer a documentação das apis utilizando o padrão OpenApi, tem suporte para várias linguagens, e um json que vc pode gerar na mão.
+
 ## Git e GitHub
 
 

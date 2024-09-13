@@ -15,6 +15,7 @@ A principio teremos um crud com todas as operações básicas para salvar o json
 ```
 {
    "sensorName":"Bug factory DBL",
+   "data" "2024-09-13T14:30:46Z"
    "coordinates":[
       42.012,
       32.00
@@ -45,9 +46,8 @@ Fazer a documentação das apis utilizando o padrão OpenApi, tem suporte para v
 ## Git e GitHub
 
 
-Vamos fazer o uso de git e github para armazenar e versionar o projeto e iremos seguir o seguinte githubflow
+Vamos fazer o uso de git e github para armazenar e versionar o projeto
 
-* Branchs Release
 * Branchs de Feature
 * * feature-1
 * * feature-2
@@ -56,17 +56,6 @@ Vamos fazer o uso de git e github para armazenar e versionar o projeto e iremos 
 * Dev
 * Staging
 * Master
-
-O fluxo de criação/submissão de code review será feito via diagrama abaixo
-
-
-Stg -> release
-Release -> feature
-feature -> pr -> release
-release -> cria uma branch temporaria -> dev (não precisa de code review)
-Sprint -> release -> stg (code review) -> Mostramos para o pessoal
-STG -> PRD
-
 
 
 ## Github Actions
